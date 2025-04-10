@@ -16,7 +16,7 @@ spec = Gem::Specification.new do |s|
   #  "README"
   #]
   s.add_development_dependency 'rspec', '~> 2.12'
-  s.add_development_dependency 'autotest', '~> 4.4'
+  s.add_development_dependency 'autotest', '~> 5.0'
 
   s.authors = ["Sen"]
 
